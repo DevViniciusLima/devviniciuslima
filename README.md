@@ -2,11 +2,11 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Vinícius Lima, tenho 34 anos e sou natural do Rio de Janeiro.
+Me chamo Vinícius Lima, tenho 34 anos e sou natural do Rio de Janeiro.<br>
 Concluí meu ensino médio no Colégio Santa Rita de Cássia, na qual me formei como Técnico Administrativo.<br>
 Me formei no curso Desenvolvimento Full Stack pela Estácio.<br>
 Participei do programa Desenvolve que foi uma parceria da Boticário com a Koru em 2025 e do programa Transforma Futuros 2026 pela Recode.<br>
-No momento estou mais voltado a aprender as tecnologias de Backend.
+No momento estou mais voltado a aprender as tecnologias de Backend.<br>
 
 ---
 
